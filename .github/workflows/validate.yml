@@ -1,0 +1,13 @@
+name: Validate digital presence audit
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m unittest discover -v
+      - run: python3 build.py --out /tmp/audit-index.html && cmp index.html /tmp/audit-index.html
