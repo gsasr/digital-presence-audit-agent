@@ -1,0 +1,53 @@
+{
+  "rules": {
+    "correct": 12,
+    "total": 18,
+    "errors": [
+      {
+        "text": "Marque uma reunião com nosso especialista",
+        "expected": "contact",
+        "predicted": "generic"
+      },
+      {
+        "text": "Peça uma proposta comercial",
+        "expected": "contact",
+        "predicted": "generic"
+      },
+      {
+        "text": "Converse com nossa equipe de vendas",
+        "expected": "contact",
+        "predicted": "generic"
+      },
+      {
+        "text": "Consulte os indicadores públicos",
+        "expected": "evidence",
+        "predicted": "generic"
+      },
+      {
+        "text": "Leia os resultados do projeto-piloto",
+        "expected": "evidence",
+        "predicted": "generic"
+      },
+      {
+        "text": "Veja as evidências de desempenho",
+        "expected": "evidence",
+        "predicted": "generic"
+      }
+    ],
+    "median_us_per_case": 3.57,
+    "repeat_consistent": true
+  },
+  "naive_bayes": {
+    "correct": 17,
+    "total": 18,
+    "errors": [
+      {
+        "text": "Veja detalhes",
+        "expected": "generic",
+        "predicted": "evidence"
+      }
+    ],
+    "median_us_per_case": 5.65,
+    "repeat_consistent": true
+  }
+}

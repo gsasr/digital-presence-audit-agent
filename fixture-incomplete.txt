@@ -1,0 +1,1 @@
+<!doctype html><html><head><title>Estúdio Horizonte</title></head><body><main><h1>Bem-vindo</h1><p>Criamos soluções. Saiba mais sobre nós.</p><h2>Informações</h2><img src="/ilustracao.png"><a href="#">Saiba mais</a></main></body></html>
