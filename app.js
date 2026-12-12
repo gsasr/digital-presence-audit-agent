@@ -3,7 +3,7 @@
 const byId = (id) => document.getElementById(id);
 const copy = {
 pt: {
-  skip:'Pular para o conteúdo', eyebrow:'Laboratório autoral · Fase 10',
+  skip:'Pular para o conteúdo', eyebrow:'Laboratório autoral',
   intro:'Transforme sinais públicos em uma pauta de ação. Compare cenários e abra a evidência por trás de cada achado.',
   badge:'Demonstração sem coleta ao vivo · Casos registrados',
   controls:'Escolha um cenário', controlHelp:'Esta página não consulta os domínios nem os sistemas de IA. Para auditorias reais, use a CLI local.',
@@ -22,7 +22,7 @@ pt: {
   fixture:'Caso sintético · HTML de referência', live:'Coleta local registrada', recordedMode:'Relatório registrado', error:'Não foi possível abrir os relatórios incorporados.',
   high:'Alto', medium:'Médio', low:'Baixo', priority:'Prioridade', comparator:'Comparação', auditDate:'Coleta ou referência'
 }, en: {
-  skip:'Skip to content', eyebrow:'Personal lab · Phase 10',
+  skip:'Skip to content', eyebrow:'Personal lab',
   intro:'Turn public signals into a practical backlog. Compare cases and inspect the evidence behind each finding.',
   badge:'No live collection in this demo · Recorded cases',
   controls:'Choose a case', controlHelp:'This page does not query websites or AI systems. Use the local CLI for a live audit.',
