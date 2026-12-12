@@ -1,5 +1,5 @@
 # Digital Presence Audit Agent
-Gabriel Santa Rosa · Applied AI Portfolio · Fase 10
+Gabriel Santa Rosa · Applied AI Portfolio
 
 [Demo pública](https://gsasr.github.io/digital-presence-audit-agent/)
 
